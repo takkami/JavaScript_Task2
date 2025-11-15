@@ -1,0 +1,30 @@
+table {
+  width: 400px;
+  height: 300px;
+  text-align: center;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 0;
+}
+
+input {
+  width: 110px;
+  height: 40px;
+  font-size: 25px;
+  border-radius: 10px;
+}
+
+.display {
+  width: 450px;
+  border-radius: 0;
+  text-align: right;
+  font-size: 35px;
+  color: white;
+  background: #000;
+}
+
+.wide {
+  width: 225px;
+}

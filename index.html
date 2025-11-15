@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <script
+      src="https://code.jquery.com/jquery-3.2.1.js"
+      integrity="sha256-DZAnKJ/6XZ9si04Hgrsxu/8s717jcIzLy3oi35EouyE="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="main.css" />
+    <title>電卓</title>
+  </head>
+
+  <body>
+    <div class="calculator">
+      <table>
+        <tr>
+          <td colspan="4">
+            <input type="text" class="display" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="button" value="7" class="btn-number" data-value="7" />
+          </td>
+          <td>
+            <input type="button" value="8" class="btn-number" data-value="8" />
+          </td>
+          <td>
+            <input type="button" value="9" class="btn-number" data-value="9" />
+          </td>
+          <td>
+            <input type="button" value="+" class="btn-operator" data-op="+" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="button" value="4" class="btn-number" data-value="4" />
+          </td>
+          <td>
+            <input type="button" value="5" class="btn-number" data-value="5" />
+          </td>
+          <td>
+            <input type="button" value="6" class="btn-number" data-value="6" />
+          </td>
+          <td>
+            <input type="button" value="-" class="btn-operator" data-op="-" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="button" value="1" class="btn-number" data-value="1" />
+          </td>
+          <td>
+            <input type="button" value="2" class="btn-number" data-value="2" />
+          </td>
+          <td>
+            <input type="button" value="3" class="btn-number" data-value="3" />
+          </td>
+          <td>
+            <input type="button" value="*" class="btn-operator" data-op="*" />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <input type="button" value="0" class="btn-number" data-value="0" />
+          </td>
+          <td>
+            <input
+              type="button"
+              value="00"
+              class="btn-number"
+              data-value="00"
+            />
+          </td>
+          <td><input type="button" value="." class="btn-dot" /></td>
+          <td>
+            <input type="button" value="/" class="btn-operator" data-op="/" />
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2">
+            <input type="button" value="AC" class="wide btn-ac" />
+          </td>
+          <td colspan="2">
+            <input type="button" value="=" class="wide btn-equal" />
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
